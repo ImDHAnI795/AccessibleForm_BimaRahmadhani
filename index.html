@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="Professional Accessible Form UI" />
+
+    <meta name="keywords" content="HTML, CSS, JavaScript, Accessible Form" />
+
+    <meta name="author" content="Bima Rahmadhani" />
+
+    <title>Accessible Form UI</title>
+
+    <!-- Google Fonts -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section class="form-section">
+      <div class="form-container">
+        <!-- LEFT -->
+
+        <div class="form-left">
+          <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h2>Secure Register</h2>
+          </div>
+
+          <h1>Create Your Account</h1>
+
+          <p>
+            Build your professional account with strong password security and
+            accessibility support.
+          </p>
+
+          <!-- FORM -->
+
+          <form>
+            <!-- FULL NAME -->
+
+            <div class="input-group">
+              <label for="fullname"> Full Name </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                  type="text"
+                  id="fullname"
+                  placeholder="Enter your full name"
+                  aria-required="true"
+                />
+              </div>
+
+              <small class="error-message"> Please enter your full name </small>
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="input-group">
+              <label for="email"> Email Address </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter your email"
+                  aria-required="true"
+                />
+              </div>
+
+              <small class="error-message"> Please enter a valid email </small>
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-group">
+              <label for="password"> Password </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Enter your password"
+                  aria-required="true"
+                />
+
+                <button
+                  type="button"
+                  id="togglePassword"
+                  aria-label="Show Password"
+                >
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+
+              <small class="error-message">
+                Password does not meet requirements
+              </small>
+            </div>
+
+            <!-- CONFIRM PASSWORD -->
+
+            <div class="input-group">
+              <label for="confirmPassword"> Confirm Password </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                  type="password"
+                  id="confirmPassword"
+                  placeholder="Confirm your password"
+                  aria-required="true"
+                />
+              </div>
+
+              <small class="error-message"> Passwords do not match </small>
+            </div>
+
+            <!-- BUTTON -->
+
+            <button type="submit" class="submit-btn">Create Account</button>
+          </form>
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="form-right">
+          <div class="progress-card">
+            <h3>Form Completeness</h3>
+
+            <!-- Progress -->
+
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <span id="progressText"> 0% Completed </span>
+
+            <!-- CHECKLIST -->
+
+            <div class="checklist">
+              <div class="check-item" id="checkName">
+                <i class="fa-solid fa-circle"></i>
+
+                Full name entered
+              </div>
+
+              <div class="check-item" id="checkEmail">
+                <i class="fa-solid fa-circle"></i>
+
+                Valid email address
+              </div>
+
+              <div class="check-item" id="checkPassword">
+                <i class="fa-solid fa-circle"></i>
+
+                Strong password
+              </div>
+
+              <div class="check-item" id="checkMatch">
+                <i class="fa-solid fa-circle"></i>
+
+                Passwords match
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
